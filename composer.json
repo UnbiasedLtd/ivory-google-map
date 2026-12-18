@@ -20,7 +20,7 @@
         "symfony/event-dispatcher": "^6.4 || ^7.0",
         "symfony/serializer": "^6.4 || ^7.0",
         "symfony/property-access": "^6.4 || ^7.0",
-        "phpdocumentor/reflection-docblock": "^5.3",
+        "phpdocumentor/reflection-docblock": "^5.3 || ^6.0",
         "php-http/message-factory": "^1.1"
     },
     "require-dev": {
